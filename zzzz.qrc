@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>416638330_1579586442868600_5105042815868127941_n.jpg</file>
+        <file>423944122_271440955977373_3526961427717790822_n.png</file>
+    </qresource>
+</RCC>
