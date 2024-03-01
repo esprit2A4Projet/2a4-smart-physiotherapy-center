@@ -1,0 +1,36 @@
+#ifndef EQUIPEMENT_H
+#define EQUIPEMENT_H
+
+#include<QString>
+#include<QSqlQuery>
+#include<QSqlQueryModel>
+
+class Equipement
+{
+    QString TYPE_CAT;
+    int CODE, ID_FOURNISSEUR, QUANTITE, ARG_UNIT, ARG_TOT;
+
+public:
+    Equipement();
+    Equipement(int, int, int, QString, int, int);
+
+    QString getTYPE_CAT() const { return TYPE_CAT; }
+    int getCODE() const { return CODE; }
+    int getID_FOURNISSEUR() const { return ID_FOURNISSEUR; }
+    int getQUANTITE() const { return QUANTITE; }
+    int getARG_UNIT() const { return ARG_UNIT; }
+    int getARG_TOT() const { return ARG_TOT; }
+
+    void setTYPE_CAT(const QString &t) { TYPE_CAT = t; }
+    void setCODE(int code) { CODE = code; }
+    void setID_FOURNISSEUR(int id) { ID_FOURNISSEUR = id; }
+    void setQUANTITE(int quantite) { QUANTITE = quantite; }
+    void setARG_UNIT(int argUnit) { ARG_UNIT = argUnit; }
+    void setARG_TOT(int argTot) { ARG_TOT = argTot; }
+
+    bool ajouter();
+    QSqlQueryModel *afficher();
+    bool supprimer(int);
+};
+
+#endif // EQUIPEMENT_H

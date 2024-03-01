@@ -147,7 +147,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
           <string/>
          </property>
         </widget>
-        <widget class="QLineEdit" name="id_don">
+        <widget class="QLineEdit" name="lineedit_code">
          <property name="geometry">
           <rect>
            <x>120</x>
@@ -255,13 +255,13 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
            <string>Type cathégorie:</string>
           </property>
          </widget>
-         <widget class="QComboBox" name="c2_3">
+         <widget class="QLineEdit" name="aa">
           <property name="geometry">
            <rect>
-            <x>90</x>
-            <y>80</y>
-            <width>171</width>
-            <height>22</height>
+            <x>60</x>
+            <y>90</y>
+            <width>201</width>
+            <height>20</height>
            </rect>
           </property>
           <property name="styleSheet">
@@ -272,26 +272,9 @@ color:black;
 font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
 </string>
           </property>
-          <item>
-           <property name="text">
-            <string>appareils</string>
-           </property>
-          </item>
-          <item>
-           <property name="text">
-            <string>logiciels</string>
-           </property>
-          </item>
-          <item>
-           <property name="text">
-            <string>meubles</string>
-           </property>
-          </item>
-          <item>
-           <property name="text">
-            <string>accessoires</string>
-           </property>
-          </item>
+          <property name="text">
+           <string/>
+          </property>
          </widget>
         </widget>
         <widget class="QGroupBox" name="groupBox_17">
@@ -338,7 +321,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
           </property>
          </widget>
         </widget>
-        <widget class="QPushButton" name="boutonajoutdon">
+        <widget class="QPushButton" name="ajouter">
          <property name="geometry">
           <rect>
            <x>210</x>
@@ -391,7 +374,7 @@ color:white;
 }</string>
          </property>
          <property name="text">
-          <string>valider </string>
+          <string>valider</string>
          </property>
         </widget>
         <widget class="QPushButton" name="pushButton_Cal">

@@ -20,6 +20,7 @@ private slots:
     void openCalculator();
     void exportToExcel();
     void on_quitter_clicked();
+    void on_ajouter_clicked();
 
 private:
     Ui::MainWindow *ui;
