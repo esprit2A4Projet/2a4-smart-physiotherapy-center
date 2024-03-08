@@ -1,6 +1,10 @@
 QT       += core gui \
     quick
 QT += axcontainer
+QT += sql
+QT += core sql
+QT += widgets
+QT += printsupport
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -18,12 +22,14 @@ DEFINES += QT_DEPRECATED_WARNINGS
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
-    gest_empl.cpp \
+    connection.cpp \
+    equipement.cpp \
     main.cpp \
     mainwindow.cpp
 
 HEADERS += \
-    gest_empl.h \
+    connection.h \
+    equipement.h \
     mainwindow.h
 
 FORMS += \
