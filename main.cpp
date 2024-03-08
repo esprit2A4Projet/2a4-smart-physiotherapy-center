@@ -3,6 +3,7 @@
 #include "connexion.h"
 #include <QMessageBox>
 #include <QApplication>
+
 //#include <QProcess>
 
 int main(int argc, char *argv[])
@@ -12,11 +13,11 @@ int main(int argc, char *argv[])
     w.show();
     Client c ;
     connexion o;
-  bool test = c.createconnect();
+  bool test = o.createconnect();
     if(test)
     {
         w.show();
-          QMessageBox::critical(nullptr, QObject::tr("database is open"),
+          QMessageBox::information(nullptr, QObject::tr("database is open"),
                         QObject::tr("connection successful.\n"
                                     "Click Cancel to exit."), QMessageBox::Cancel);
 
@@ -31,7 +32,7 @@ int main(int argc, char *argv[])
 
 
 
-    return a.exec();
+    //return a.exec();
 }
 
 

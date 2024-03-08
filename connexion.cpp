@@ -2,6 +2,7 @@
 #include <QSqlDatabase>
 #include <QSqlError>
 #include <QSqlQuery>
+
 connexion::connexion()
 {
 
@@ -9,9 +10,9 @@ connexion::connexion()
 bool connexion::createconnect() {
     bool test = false;
     QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
-    db.setDatabaseName("test-db");
-    db.setUserName("Malek");
-    db.setPassword("Malek22");
+    db.setDatabaseName("test");
+    db.setUserName("malak");
+    db.setPassword("malak");
     if (db.open())
         test = true;
 

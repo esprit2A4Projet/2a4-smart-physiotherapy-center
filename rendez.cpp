@@ -14,9 +14,9 @@ rendez::~rendez()
 }
 void rendez::setclient(Client c)
 {
-    c.setid(ui->lineEditNom_2->text());
-    c.setdate(ui->dateEdit_2->date());
-     c.setTel(ui->lineEditNom_3->text());
-      c.setheure(ui->timeEdit_2->text());
+    c.setID(ui->lineEditNom_2->text());
+    c.setDAT(ui->dateEdit_2->date());
+     c.setTEL(ui->lineEditNom_3->text());
+      c.setHEURE(ui->timeEdit_2->text());
 
 }

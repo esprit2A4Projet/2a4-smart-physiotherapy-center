@@ -4,32 +4,39 @@
 #include <QSqlQuery>
 #include <QSqlQueryModel>
 #include <QDate>
+#include <QTime>
+#include<QSqlQuery>
+
 
 class Client
 {
 public:
-    void setid(QString n );
-    void setdate(QDate n );
-    void setTel(QString n );
-    void setheure(QString n );
+    void setID(QString n );
+    void setDAT(QDate n );
+    void setTEL(QString n );
+    void setHEURE(QString n );
 
-    QString get_id();
-      QString get_date();
-        QString get_Tel();
-          QString get_heure();
-            Client();
- Client(QString id, QString date, QString Tel, QString heure);
+    QString get_ID();
+      QDate get_DAT();
+        QString get_TEL();
+          QString get_HEURE();
 
+          Client(){}
+          Client (QString,QDate,QString,QString);
     bool createconnect();
     bool Ajouter();
+
     QSqlQueryModel * afficher();
-    bool supprimer();
+    bool supprimer(QString ID);
+    bool chercher(QString ID);
+    bool modifier();
+    bool reset();
 
 private:
-    QString id, Tel, heure, date ;
-
-
+    QString ID, TEL, HEURE;
+    QDate DAT;
+QString IDString;
 };
 
-
 #endif // CLIENT_H
+
