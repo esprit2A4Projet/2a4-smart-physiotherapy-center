@@ -154,10 +154,10 @@ color:pink</string>
    <widget class="QTabWidget" name="tabWidget">
     <property name="geometry">
      <rect>
-      <x>360</x>
-      <y>100</y>
-      <width>421</width>
-      <height>351</height>
+      <x>300</x>
+      <y>70</y>
+      <width>631</width>
+      <height>361</height>
      </rect>
     </property>
     <property name="styleSheet">
@@ -165,52 +165,13 @@ color:pink</string>
 </string>
     </property>
     <property name="currentIndex">
-     <number>1</number>
+     <number>0</number>
     </property>
     <widget class="QWidget" name="tab">
      <attribute name="title">
       <string>Afficher</string>
      </attribute>
-     <widget class="QListWidget" name="listWidget">
-      <property name="geometry">
-       <rect>
-        <x>60</x>
-        <y>70</y>
-        <width>256</width>
-        <height>192</height>
-       </rect>
-      </property>
-      <property name="styleSheet">
-       <string notr="true">background:white;
-border-radius:10px;
-border: 1.5px solid skyblue;
-color:black;
-font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
-</string>
-      </property>
-     </widget>
-     <widget class="QPushButton" name="pushButton_6">
-      <property name="geometry">
-       <rect>
-        <x>30</x>
-        <y>30</y>
-        <width>93</width>
-        <height>28</height>
-       </rect>
-      </property>
-      <property name="styleSheet">
-       <string notr="true">background:white;
-border-radius:10px;
-border: 1.5px solid skyblue;
-color:skyblue;
-font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
-</string>
-      </property>
-      <property name="text">
-       <string>Chercher</string>
-      </property>
-     </widget>
-     <widget class="QPushButton" name="pushButton_3">
+     <widget class="QPushButton" name="tri">
       <property name="geometry">
        <rect>
         <x>250</x>
@@ -227,10 +188,10 @@ color:skyblue;
 font: 63 8pt &quot;Cascadia Code SemiBold&quot;;</string>
       </property>
       <property name="text">
-       <string>Trier par alphabet</string>
+       <string>Trier par identif</string>
       </property>
      </widget>
-     <widget class="QPushButton" name="pushButton_4">
+     <widget class="QPushButton" name="PDF">
       <property name="geometry">
        <rect>
         <x>130</x>
@@ -250,7 +211,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;</string>
        <string>PDF</string>
       </property>
      </widget>
-     <widget class="QPushButton" name="pushButton_5">
+     <widget class="QPushButton" name="reset">
       <property name="geometry">
        <rect>
         <x>20</x>
@@ -268,6 +229,68 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;</string>
       </property>
       <property name="text">
        <string>reset</string>
+      </property>
+     </widget>
+     <widget class="QTableView" name="tableView_3">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>31</y>
+        <width>581</width>
+        <height>211</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:white;
+border-radius:10px;
+
+border: 1.5px solid skyblue;
+
+color:black;
+
+font: 63 8pt &quot;Cascadia Code SemiBold&quot;;</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="afficher">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>270</y>
+        <width>93</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:white;
+border-radius:10px;
+border: 1.5px solid skyblue;
+color:skyblue;
+font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
+</string>
+      </property>
+      <property name="text">
+       <string>afficher</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="history">
+      <property name="geometry">
+       <rect>
+        <x>530</x>
+        <y>270</y>
+        <width>93</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:white;
+border-radius:10px;
+border: 1.5px solid skyblue;
+color:skyblue;
+font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
+</string>
+      </property>
+      <property name="text">
+       <string>historique</string>
       </property>
      </widget>
     </widget>
@@ -497,7 +520,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
        <enum>Qt::AutoText</enum>
       </property>
      </widget>
-     <widget class="QPushButton" name="pushButton_2">
+     <widget class="QPushButton" name="modifier">
       <property name="geometry">
        <rect>
         <x>120</x>
@@ -551,7 +574,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
      <attribute name="title">
       <string>Supprimer</string>
      </attribute>
-     <widget class="QPushButton" name="pushButtonS">
+     <widget class="QPushButton" name="supprimer">
       <property name="geometry">
        <rect>
         <x>110</x>
@@ -572,7 +595,7 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
        <string>Supprimer</string>
       </property>
      </widget>
-     <widget class="QLineEdit" name="lineEditCinS">
+     <widget class="QLineEdit" name="lineEditNom_6">
       <property name="geometry">
        <rect>
         <x>160</x>
@@ -607,11 +630,71 @@ font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
       </property>
      </widget>
     </widget>
+    <widget class="QWidget" name="tab_3">
+     <attribute name="title">
+      <string>recherche</string>
+     </attribute>
+     <widget class="QLineEdit" name="cherche">
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>90</y>
+        <width>113</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:white;
+border-radius:10px;
+border: 1.5px solid skyblue;
+color:black;
+font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
+</string>
+      </property>
+      <property name="maxLength">
+       <number>8</number>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="re">
+      <property name="geometry">
+       <rect>
+        <x>250</x>
+        <y>180</y>
+        <width>151</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:white;
+border-radius:10px;
+border: 1.5px solid skyblue;
+color:skyblue;
+font: 63 8pt &quot;Cascadia Code SemiBold&quot;;
+</string>
+      </property>
+      <property name="text">
+       <string>chercher</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>90</y>
+        <width>56</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>ID</string>
+      </property>
+     </widget>
+    </widget>
    </widget>
    <widget class="QLabel" name="label_11">
     <property name="geometry">
      <rect>
-      <x>830</x>
+      <x>890</x>
       <y>20</y>
       <width>241</width>
       <height>311</height>
