@@ -2,11 +2,14 @@
 #include <QApplication>
 #include <QMessageBox>
 #include "connection.h"
+#include<QWidget>
+#include "client.h"
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    connection c;
-    bool test=c.createconnection();
+    connexion o;
+        Client c ;
+    bool test=c.createconnect();
     MainWindow w;
     if(test)
     {w.show();

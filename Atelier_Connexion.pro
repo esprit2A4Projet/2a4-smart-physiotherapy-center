@@ -4,7 +4,7 @@
 #
 #-------------------------------------------------
 
-QT       += core gui sql
+QT += core gui sql printsupport
 QT += axcontainer
 QT += sql
 QT += core sql
@@ -29,6 +29,7 @@ DEFINES += QT_DEPRECATED_WARNINGS
 CONFIG += c++11
 
 SOURCES += \
+    client.cpp \
     employe.cpp \
     equipement.cpp \
         main.cpp \
@@ -36,6 +37,7 @@ SOURCES += \
     connection.cpp
 
 HEADERS += \
+    client.h \
     employe.h \
     equipement.h \
         mainwindow.h \

@@ -1,34 +1,22 @@
 #include "connection.h"
-#include <QDebug>
+#include <QSqlDatabase>
 #include <QSqlError>
 #include <QSqlQuery>
 
-connection::connection()
+connexion::connexion()
 {
-    // Constructor body is empty
-}
 
-bool connection::createconnection()
-{
-    db = QSqlDatabase::addDatabase("QODBC");
-    db.setDatabaseName("test-bd");
-    db.setUserName("koussay");
-    db.setPassword("koussay");
+}
+bool connexion::createconnect() {
+    bool test = false;
+    QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
+    db.setDatabaseName("test");
+    db.setUserName("malak");
+    db.setPassword("malak");
     if (db.open())
-    {
-        qDebug() << "Connection to the database successful";
-        return true;
-    }
-    else
-    {
-        QSqlError lastError = db.lastError();
-        qDebug() << "Failed to connect to the database. Error: " << lastError.text();
-        return false;
-    }
-}
+        test = true;
 
-
-void connection::closeconnection()
-{
-    db.close();
+    return test;
 }
+void connexion::closeconexion(){ db.close();}
+
