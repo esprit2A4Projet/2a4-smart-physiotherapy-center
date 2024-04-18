@@ -1,0 +1,38 @@
+----------------------***-----------------------<br>
+
+<b style='font-size: 14px; color: #00008B;'>Historique de Suppression :</b><br> 
+<br>[ jeu. avr. 18 23:22:36 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br>
+</span>
+
+<br>[ jeu. avr. 18 23:22:44 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br>
+</span>
+
+<br>[ jeu. avr. 18 23:22:52 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>4444</b><br>
+</span>
+
+----------------------***-----------------------<br>
+
+<b style='font-size: 14px; color: #800080;'>Historique de Modifications :</b><br> 
+
+
+<br>
+[jeu. avr. 18 23:22:31]-  Un equipement a été modifié dans la table equipement avec avec le code: <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>1</b><br>
+</span>
+
+----------------------***-----------------------<br>
+
+<b style='font-size: 14px; color: darkgreen;'>Historique d'Ajout :</b><br> 
+
+<br>[jeu. avr. 18 23:22:10]-
+  Un nouveau Equipement a été ajouté de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>1</b><br></span>
+
+
+<br>[jeu. avr. 18 23:22:15]-
+  Un nouveau Equipement a été ajouté de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br></span>
+
