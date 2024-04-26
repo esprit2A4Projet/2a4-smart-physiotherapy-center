@@ -1,0 +1,23 @@
+----------------------***-----------------------<br>
+
+<b style='font-size: 14px; color: #00008B;'>Historique de Suppression :</b><br> 
+<br>[ mar. avr. 23 13:42:52 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br>
+</span>
+
+<br>[ mar. avr. 23 13:42:57 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br>
+</span>
+
+<br>[ mar. avr. 23 13:43:07 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>15</b><br>
+</span>
+
+<br>[ mar. avr. 23 13:43:16 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>99</b><br>
+</span>
+
+<br>[ mar. avr. 23 13:43:21 ]-   Un nouveau Equipement a été supprimé de la table Equipement avec le code:  <span style='color: red; font-weight: bold; font-style: italic;'> 
+<b>0</b><br>
+</span>
+
